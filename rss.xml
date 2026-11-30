@@ -9,9 +9,9 @@
             <link>https://tangweijuan.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 08 Nov 2026 05:26:29 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 06:47:32 GMT</lastBuildDate>
         <atom:link href="https://tangweijuan.com/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 08 Nov 2026 05:26:24 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 06:47:28 GMT</pubDate>
         <copyright><![CDATA[All rights reserved 2026, Ibas]]></copyright>
         <item>
             <title><![CDATA[【像素画】家居一角]]></title>
@@ -505,6 +505,13 @@
             <link>/illustration/watercolour</link>
             <guid isPermaLink="false">/illustration/watercolour</guid>
             <pubDate>Sat, 03 Jul 2021 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Vol.57：11个设计资源]]></title>
+            <description><![CDATA[包含图标、字体、灵感资源等。]]></description>
+            <link>/weekly/vol-57</link>
+            <guid isPermaLink="false">/weekly/vol-57</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Vol.56：深秋的一些简短记录]]></title>
