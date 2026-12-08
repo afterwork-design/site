@@ -9,9 +9,9 @@
             <link>https://tangweijuan.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 06:47:32 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 03:04:59 GMT</lastBuildDate>
         <atom:link href="https://tangweijuan.com/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 30 Nov 2026 06:47:28 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 03:04:52 GMT</pubDate>
         <copyright><![CDATA[All rights reserved 2026, Ibas]]></copyright>
         <item>
             <title><![CDATA[【像素画】家居一角]]></title>
@@ -505,6 +505,13 @@
             <link>/illustration/watercolour</link>
             <guid isPermaLink="false">/illustration/watercolour</guid>
             <pubDate>Sat, 03 Jul 2021 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Vol.58：AI产品体验设计学习资源]]></title>
+            <description><![CDATA[整理了 AI 产品设计相关的官方指南、交互设计规范、模式库、实践案例与学习课程，帮助 UI/UX 设计师建立系统的 AI 产品体验设计知识体系。]]></description>
+            <link>/weekly/vol-58</link>
+            <guid isPermaLink="false">/weekly/vol-58</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Vol.57：11个设计资源]]></title>
